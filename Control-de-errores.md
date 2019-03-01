@@ -2,6 +2,7 @@
 
 Todas las excepciones deben ser asignadas en un payload de error.
 A continuación se muestra un ejemplo de cómo podría verse un payload de error en formato JSON:
+
 `{
   "resultado": [
    {
